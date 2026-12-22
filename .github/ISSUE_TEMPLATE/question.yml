@@ -1,0 +1,19 @@
+name: Ask a question
+description: Get help with installation, settings or playing the game.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: This question will be public. Leave out personal information, full logs, game files and saves.
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like to know?
+      description: Include what you have tried so far. Mark story spoilers in the title.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Which part of Forever?
+      description: Name the scene, edition, feature or page if relevant.
