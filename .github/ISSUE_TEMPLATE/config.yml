@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse existing reports
+    url: https://github.com/NellInc/RTZForever-Feedback/issues
+    about: Find a known problem or add details to an existing report.
