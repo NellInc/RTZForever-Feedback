@@ -1,0 +1,24 @@
+name: Report a bug
+description: Something went wrong in the game, player, packs or website.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This report will be public. Crop screenshots and leave out personal information, full logs, game files and saves.
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Name the scene, pack or page. You can attach a cropped screenshot here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Tell us what you did just before it happened and what you expected instead.
+  - type: input
+    id: setup
+    attributes:
+      label: Where did this happen?
+      description: Include the edition, player version, operating system or browser if relevant.
